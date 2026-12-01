@@ -1,0 +1,168 @@
+.loading-map {
+    font-size: 1.5rem;
+    height: 100%;
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 100%;
+}
+
+.mapboxgl-popup-content {
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+}
+
+.popup-content h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.2rem;
+    color: #ff8e3c;
+}
+
+.popup-content p {
+    margin: 0;
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+.search-bar-container{
+    background-color: #2a2a2a;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    left: 20px;
+    padding: 5px;
+    position: fixed;
+    top: 20px;
+    width: 200px;
+    z-index: 999;
+}
+
+input{
+    color: white;
+}
+
+input::placeholder {
+    color: #ff8e3c;
+    opacity: 1;
+}
+
+
+button:hover {
+    background-color: #ff8e3c;
+    color: #2a2a2a;
+    font-weight: bold;
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+/* ===== NUEVO: panel de la ruta (API de Directions) ===== */
+.route-info {
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    color: #ffffff;
+    left: 50%;
+    max-width: calc(100% - 32px);
+    padding: 14px 16px;
+    position: fixed;
+    transform: translateX(-50%);
+    width: 340px;
+    z-index: 999;
+}
+
+.route-destino {
+    margin: 0 0 10px 0;
+    font-size: 0.95rem;
+}
+
+.route-destino strong {
+    color: #ff8e3c;
+}
+
+.route-modos {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.route-modo {
+    flex: 1;
+    background-color: transparent;
+    border: 1px solid #ff8e3c;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 4px 0;
+    font-size: 0.85rem;
+}
+
+.route-modo.activo {
+    background-color: #ff8e3c;
+    color: #2a2a2a;
+    font-weight: bold;
+}
+
+.route-modo:disabled {
+    opacity: 0.6;
+}
+
+.route-datos {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.route-valor {
+    display: block;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ff8e3c;
+}
+
+.route-etiqueta {
+    font-size: 0.8rem;
+    color: #cccccc;
+}
+
+.route-cargando {
+    text-align: center;
+    margin: 0 0 12px 0;
+}
+
+.route-quitar {
+    width: 100%;
+    background-color: transparent;
+    border: 1px solid #888888;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 5px 0;
+}
+
+
+/* Clases que antes venían del Bootstrap alfa (ahora se definen aquí) */
+.form-input {
+    display: block;
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 0.375rem;
+    background-color: #fff;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.theme-primary {
+    background-color: #0d6efd;
+    color: #fff;
+}
